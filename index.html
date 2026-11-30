@@ -92,6 +92,8 @@ main{padding:1.5rem 2rem 4rem;max-width:1200px}
 @media(prefers-reduced-motion:reduce){.load{animation:none}}
 @page{size:A4;margin:0}
 @media print{
+ :root,html,body{color-scheme:light!important;background:#fff!important;color:#000!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ #app,main,#view,.stage,.isi{background:#fff!important;color:#000!important}
  body[data-cetak=paper] #paperKunci,body[data-cetak=paperKunci] #paper{display:none!important}
  body{background:#fff}#auth,nav,#topbar,#deko,.top,.card,.actions,.status,.no-print{display:none!important}
  #app{display:block}main{padding:0;max-width:none}.grid{display:block}.stage{border:0;padding:0;background:#fff;overflow:visible}.paper{zoom:1!important;box-shadow:none;padding:16mm 20mm;max-width:none;-webkit-box-decoration-break:clone;box-decoration-break:clone}
